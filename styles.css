@@ -1,0 +1,48 @@
+body {
+  background-color: #e1e8f0;
+  margin: 0% 15% 0% 15%;
+}
+
+h1 {
+  text-align: center;
+  font-family: "Quicksand", sans-serif;
+}
+
+.container {
+  display: flex;
+  height: 90vh;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+
+}
+
+img {
+  height: 512px;
+  box-shadow: 10px 10px 10px 0px gray;
+}
+
+.j {
+  border-top-left-radius: 5%;
+  border-bottom-left-radius: 5%;
+}
+
+.n {
+  border-bottom-right-radius: 5%;
+  border-top-right-radius: 5%;
+}
+
+img:hover {
+  transform: scaleX(1.1) scaleY(1.1);
+  transition: transform 1s ease;
+}
+
+img:active {
+  opacity: 75%;
+}
+
+p {
+  font-family: "Quicksand", sans-serif;
+  font-size: 2rem;
+  text-align: justify;
+}
